@@ -1,0 +1,149 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.HomeMainNw {
+  .HomeMainNwrow {
+    background-image: url("../../assets/images/dashBanner.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    height: 300px;
+    align-items: center;
+    padding: 20px;
+
+    :global(h1) {
+      font-size: 1.9rem;
+    }
+  }
+}
+
+.cardBox {
+  background: #29303d71;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid #3c424ed8;
+  border-radius: 10px;
+  color: #fff;
+  height: 100%;
+  padding: 50px 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+
+  &:hover {
+    transform: translateY(-5px);
+    border: 1px solid #3952d0d2;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  }
+
+  .float {
+    position: absolute;
+    top: 12px;
+    left: -50px;
+    width: 160px;
+    padding: 8px 0;
+    background-color: $primary-color;
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    transform: rotate(-45deg);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+    letter-spacing: 0.5px;
+  }
+
+  .cardTitle {
+    font-size: 1rem;
+    color: #fff;
+    margin-bottom: 10px;
+    background: #29303d71;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid #3c424ed8;
+    width: fit-content;
+    margin: auto;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  .cardText {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 8px;
+  }
+}
+
+.leftShadow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+
+  &::before {
+    content: "";
+    background: radial-gradient($primary-color 0, transparent 65%);
+    filter: blur(50px);
+    -webkit-filter: blur(50px);
+    transform: translateZ(0);
+    border-radius: 50%;
+    position: absolute;
+    inset: -50% 15% 80%;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 20%;
+    height: 1px;
+    width: 60%;
+    top: 0;
+    background: linear-gradient(to right,
+        rgba($primary-color, 0) 0%,
+        $primary-color 30%,
+        $primary-color 70%,
+        rgba($primary-color, 0) 100%);
+  }
+}
+
+.popUpModal {
+  @include respond-to(desktop) {
+    :global(.modal-dialog) {
+      max-width: 600px;
+    }
+  }
+
+  :global(.modal-content) {
+    background: #21222d;
+    color: #fff;
+
+    :global(.modal-header) {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+      :global(.modal-title) {
+        font-size: 18px;
+      }
+
+      :global(.btn-close) {
+        filter: invert(1);
+        opacity: 1;
+        box-shadow: none;
+      }
+    }
+
+    :global(.modal-footer) {
+      border: none;
+
+      .btnCancel {
+        background-color: transparent;
+        padding: 5px 18px;
+        font-size: 14px;
+        border: 1px solid #ffffff4d;
+        color: #dfdfdf;
+      }
+    }
+  }
+}

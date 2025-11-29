@@ -1,0 +1,193 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.dashInSecMain {
+    h1 {
+        font-size: 20px;
+
+        @include respond-to(mobile) {
+            font-size: 16px;
+        }
+    }
+
+    h5 {
+        font-size: 18px;
+        opacity: 0.8;
+
+        @include respond-to(mobile) {
+            font-size: 16px;
+        }
+    }
+
+    .dashInTxt1 {
+        color: #c5c5c5;
+        margin-bottom: 0px;
+
+        @include respond-to(mobile) {
+            font-size: 14px;
+        }
+    }
+}
+
+.dashChartSec {
+    :global(.card) {
+        background: rgba(41, 48, 61, 0.4431372549);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(60, 66, 78, 0.8470588235);
+        color: #fff;
+        height: 100%;
+
+        :global(.card-body) :global(.card-text) {
+            font-size: 14px;
+        }
+
+        :global(.card-body) :global(.card-title) {
+            font-size: 26px;
+            margin-bottom: 14px;
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+    }
+
+    :global(.form-label) {
+        font-size: 14px;
+    }
+
+    :global(.form-control) {
+        background: rgba(0, 0, 0, 0.14);
+        backdrop-filter: blur(34px);
+        -webkit-backdrop-filter: blur(34px);
+        color: #fff;
+        border: 1px solid rgba(114, 114, 114, 0.23);
+        font-size: 14px;
+        box-shadow: none !important;
+
+        &::placeholder {
+            color: #fff;
+            opacity: 0.8;
+        }
+
+        &:hover {
+            border-color: $primary-color;
+        }
+
+        &:focus {
+            background: rgba(0, 0, 0, 0.14);
+            backdrop-filter: blur(34px);
+            -webkit-backdrop-filter: blur(34px);
+            color: #fff;
+
+        }
+
+        &:focus-within {
+            border-color: $primary-color;
+        }
+    }
+
+    .btnSubmit {
+        background-color: $primary-color;
+        padding: 5px 18px;
+        font-size: 14px;
+        border: 1px solid $primary-color;
+        color: #fff;
+    }
+
+    .btnCss {
+        background: transparent;
+        color: #fff;
+        border: 1px solid #717171;
+        padding: 5px 18px;
+        border-radius: 4px;
+        font-size: 13px;
+        margin-left: 16px;
+
+        &:hover {
+            border-color: $primary-color;
+            background-color: transparent !important;
+        }
+
+        .btnIco {
+            font-size: 15px;
+            vertical-align: text-top;
+        }
+    }
+
+}
+
+.createSealReqModal {
+  @include respond-to(desktop) {
+    :global(.modal-dialog) {
+      max-width: 600px;
+    }
+  }
+
+  :global(.modal-content) {
+    background: #21222d;
+    color: #fff;
+
+    :global(.modal-header) {
+      border: none;
+
+      :global(.modal-title) {
+        font-size: 20px;
+      }
+
+      :global(.btn-close) {
+        filter: invert(1);
+        opacity: 1;
+        box-shadow: none;
+      }
+    }
+
+    :global(.form-label) {
+      font-size: 14px;
+    }
+
+    :global(.form-control) {
+      background: rgba(0, 0, 0, 0.14);
+      backdrop-filter: blur(34px);
+      -webkit-backdrop-filter: blur(34px);
+      color: #fff;
+      border: 1px solid rgba(114, 114, 114, 0.23);
+      font-size: 14px;
+      box-shadow: none;
+
+      &::placeholder {
+        color: #fff;
+        opacity: 0.4;
+      }
+    }
+
+    :global(.modal-footer) {
+      border: none;
+
+      .btnCancel {
+        background-color: transparent;
+        padding: 5px 18px;
+        font-size: 14px;
+        border: 1px solid #ffffff4d;
+        color: #dfdfdf;
+      }
+
+      .btnSubmit {
+        background-color: $primary-color;
+        padding: 5px 18px;
+        font-size: 14px;
+        border: 1px solid $primary-color;
+        color: #fff;
+      }
+    }
+
+    :global(.form-check-input) {
+      box-shadow: none;
+
+      &:checked {
+        background-color: $primary-color;
+        border-color: $primary-color;
+      }
+    }
+  }
+}

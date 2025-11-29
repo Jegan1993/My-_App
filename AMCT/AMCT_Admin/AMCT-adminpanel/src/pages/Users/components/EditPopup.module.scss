@@ -1,0 +1,104 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.offcanvasRightLgSec {
+    width: 90vw !important;
+    background-color: #21222d !important;
+    color: #FFF !important;
+
+    @include respond-to(desktop) {
+        width: 45vw !important;
+    }
+
+    @include respond-to(tablet) {
+        width: 65vw !important;
+    }
+
+    .crossClose {
+        background-color: transparent;
+        color: #FFF;
+        border: none;
+        font-size: 20px;
+    }
+
+    :global(.offcanvas-header) {
+        border-bottom: 1px solid #eeeeee20;
+    }
+
+    :global(.offcanvas-title) {
+        font-size: 17px;
+    }
+
+    :global(.form-label) {
+        font-size: 14px;
+    }
+
+    :global(.form-control) {
+        background: rgba(0, 0, 0, 0.14);
+        backdrop-filter: blur(34px);
+        -webkit-backdrop-filter: blur(34px);
+        color: #FFF;
+        border: 1px solid rgba(114, 114, 114, 0.23);
+        font-size: 14px;
+        box-shadow: none !important;
+
+        &:focus-within {
+            border-color: $primary-color;
+        }
+
+        &:focus {
+            background: rgba(0, 0, 0, 0.14);
+            color: #FFF;
+
+        }
+    }
+
+    :global(.form-select) {
+        background: rgba(0, 0, 0, 0.14);
+        backdrop-filter: blur(34px);
+        -webkit-backdrop-filter: blur(34px);
+        color: #FFF;
+        border: 1px solid rgba(114, 114, 114, 0.23);
+        font-size: 14px;
+        box-shadow: none !important;
+        background-image: url("../../../assets/images/icons/download-svg.png");
+        background-repeat: no-repeat;
+        background-position: right 10px center;
+        background-size: 12px;
+
+        option {
+            background-color: #21222d;
+        }
+
+        &:focus-within {
+            border-color: $primary-color;
+        }
+    }
+
+    :global(.input-group) {
+        border: 1px solid rgba(114, 114, 114, 0.23);
+        border-radius: 5px;
+
+        &:hover {
+            border-color: $primary-color;
+        }
+
+        &:focus-within {
+            border-color: $primary-color;
+        }
+
+        :global(.form-control) {
+            border: none;
+        }
+    }
+
+    :global(.input-group-text) {
+        background: rgba(0, 0, 0, 0.14);
+        backdrop-filter: blur(34px);
+        -webkit-backdrop-filter: blur(34px);
+        border: none;
+        padding: 0.575rem 0.75rem;
+        color: #fff;
+
+    }
+}

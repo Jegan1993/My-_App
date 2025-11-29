@@ -1,0 +1,70 @@
+@use "@/styles/abstracts/variables" as *;
+@use "@/styles/abstracts/mixins" as *;
+
+
+.HomePageMain3 {
+    :global(h2) {
+        font-size: 3.2rem;
+        font-weight: 700;
+        margin-bottom: 40px;
+
+        @include respond-to(mobile) {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+        }
+    }
+
+
+    .card {
+        background: #ffffff0e;
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        color: #fff;
+       padding: 40px 20px;
+        margin-top: 30px;
+
+        :global(h4) {
+            font-size: 24px;
+        }
+
+        :global(p) {
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+    }
+}
+
+.leftShadow {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+
+    &::before {
+        content: "";
+        background: radial-gradient($primary-color-2 0, transparent 65%);
+        transform: translateZ(0);
+        border-radius: 50%;
+        position: absolute;
+        inset: -90% 15% 80%;
+        width: 80%;
+        left: 10%;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        left: 10%;
+        height: 1px;
+        width: 80%;
+        top: 0;
+        background: linear-gradient(to right,
+                rgba($primary-color-2, 0) 0%,
+                $primary-color-2 30%,
+                $primary-color-2 70%,
+                rgba($primary-color-2, 0) 100%);
+    }
+}

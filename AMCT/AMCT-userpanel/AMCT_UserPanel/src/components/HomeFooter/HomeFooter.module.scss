@@ -1,0 +1,49 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.topNFooSection {
+    background-image: radial-gradient(ellipse at bottom center,
+            #3952d027 0%,
+            rgba(11, 21, 30, 0) 45%);
+    background-repeat: no-repeat;
+
+    .navbarBrand {
+        .logoImage {
+            width: 80px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .logoImage2 {
+            width: 180px;
+            height: auto;
+        }
+    }
+
+    .footerText {
+        opacity: 0.8;
+        font-weight: 400;
+        font-size: 15px;
+    }
+
+    .footerBottom {
+        margin-top: 40px;
+        border-top: 1px solid #ffffff2c;
+        padding-top: 30px;
+
+        .linkGroup {
+            display: flex;
+            gap: 20px;
+
+            a {
+                color: #FFF;
+                opacity: 0.8;
+                text-decoration: none;
+
+                &:hover {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+}

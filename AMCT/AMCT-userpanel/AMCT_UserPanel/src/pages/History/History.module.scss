@@ -1,0 +1,90 @@
+@use "@/styles/abstracts/variables" as *;
+@use "@/styles/abstracts/mixins" as *;
+
+.HistoryPageMain {
+  .containerMain {
+    background-color: #29303d71;
+    padding: 20px 20px;
+    border-radius: 10px;
+
+    @include respond-to(mobile) {
+      padding: 5px 10px;
+    }
+  }
+
+  .btnVarient {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+
+    :global(.nav-link) {
+      position: relative;
+      color: white;
+      border: none;
+      border-radius: 0;
+      transition: color 0.3s ease;
+      font-size: 15px;
+      background: transparent !important;
+      opacity: 0.8;
+
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0%;
+        height: 2px;
+        background-color: $primary-color;
+        transition: width 0.3s ease;
+      }
+    }
+
+    :global(.nav-link.active) {
+      color: #fff !important;
+      opacity: 1;
+
+      &::after {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.popUpModal {
+  @include respond-to(desktop) {
+    :global(.modal-dialog) {
+      max-width: 600px;
+    }
+  }
+
+  :global(.modal-content) {
+    background: #21222d;
+    color: #fff;
+
+    :global(.modal-header) {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+      :global(.modal-title) {
+        font-size: 18px;
+      }
+
+      :global(.btn-close) {
+        filter: invert(1);
+        opacity: 1;
+        box-shadow: none;
+      }
+    }
+
+    :global(.modal-footer) {
+      border: none;
+
+      .btnCancel {
+        background-color: transparent;
+        padding: 5px 18px;
+        font-size: 14px;
+        border: 1px solid #ffffff4d;
+        color: #dfdfdf;
+      }
+    }
+  }
+}

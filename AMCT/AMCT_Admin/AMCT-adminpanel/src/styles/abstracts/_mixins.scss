@@ -1,0 +1,32 @@
+
+@mixin respond-to($breakpoint) {
+    @if $breakpoint ==mobile {
+        @media (max-width: 767px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==tablet {
+        @media (min-width: 767px) and (max-width: 1100px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==desktop {
+        @media (min-width: 1101px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==navtablet {
+        @media (min-width: 767px) and (max-width: 1200px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==navdesktop {
+        @media (min-width: 1201px) {
+            @content;
+        }
+    }
+}

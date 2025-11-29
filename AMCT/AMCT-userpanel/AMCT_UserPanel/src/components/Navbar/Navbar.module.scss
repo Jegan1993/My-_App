@@ -1,0 +1,182 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.logoImage {
+    width: 70px;
+    height: auto;
+    // margin: auto;
+    display: block;
+
+    @include respond-to(mobile) {
+        width: 60px;
+    }
+}
+
+.logoImagecopy {
+    width: 140px;
+    height: auto;
+    margin-right: 10px;
+
+    @include respond-to(mobile) {
+        width: 120px;
+    }
+}
+
+.navbarToggler {
+    border: 1px solid $primary-color-2 !important;
+    color: $primary-color-2 !important;
+    font-size: 24px !important;
+    padding: 2px 8px !important;
+}
+
+
+.offcanvasNavbar {
+    background-color: $background-color !important;
+    color: $text-color !important;
+
+    :global(.nav-link) {
+        color: #FFF;
+        font-size: 15px;
+        border-bottom: 2px solid transparent;
+        width: fit-content;
+
+        &:hover {
+            color: #FFF;
+        }
+
+        &:focus {
+            color: #FFF;
+        }
+
+    }
+
+    :global(.nav-link.active) {
+        color: #FFF !important;
+        border-bottom: 2px solid $primary-color-2;
+    }
+
+    .login {
+        border: 2px solid $primary-color-2;
+        padding: 0.5em 2em;
+        color: $primary-color-2;
+        font-size: 15px;
+        background-color: transparent;
+        border-radius: 14px;
+        outline: none;
+        position: relative;
+        transition: all 0.3s;
+        width: fit-content;
+
+        @include respond-to(mobile) {
+            font-size: 14px;
+            padding: 0.4em 0.8em;
+        }
+
+        &::after {
+            pointer-events: none;
+            content: "";
+            position: absolute;
+            top: 120%;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: $primary-color-2;
+            filter: blur(2em);
+            opacity: .8;
+            transform: perspective(1.5em) rotateX(35deg) scale(1, .6);
+        }
+    }
+
+    :global(.dropdown-toggle) {
+        background-color: transparent !important;
+        border: none;
+        display: flex;
+        align-items: center;
+
+        .dashTopIcon1 {
+            font-size: 12px;
+            margin-left: 6px;
+            opacity: 0.8;
+        }
+
+        &::after {
+            display: none;
+        }
+
+        img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid $primary-color;
+            padding: 3px;
+
+            @include respond-to(mobile) {
+                width: 30px;
+                height: 30px;
+            }
+        }
+    }
+
+    :global(.dropdown-menu) {
+        background: rgb(113 113 113 / 20%);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(4px);
+        color: #FFF;
+    }
+
+    .uDetail1 {
+        padding: 10px;
+        border-bottom: 1px solid #ffffff13;
+
+        .uDetailName {
+            margin-bottom: 0px;
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        .uDetailMail {
+            margin-bottom: 0px;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+    }
+
+    .uDetail2 {
+
+        :global(.dropdown-item) {
+            color: #FFF;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 14px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+
+            &:hover {
+                background-color: #42424267;
+            }
+        }
+    }
+
+    .flagLanImg {
+        width: 16px;
+        height: 16px;
+        margin-right: 4px;
+        border-radius: 50%;
+    }
+
+    :global(.btn-close) {
+        border: 1px solid #000 !important;
+        filter: invert(1);
+        padding: 7px !important;
+    }
+
+    .selectedLang {
+        background-color: #e0f7ff !important; // Light blue highlight
+        color: #000 !important; // Ensure visible text
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+    }
+
+}

@@ -1,0 +1,62 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.otpPageMain {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.logoImage {
+    width: 140px;
+    height: auto;
+    margin: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.otpCard {
+    background: linear-gradient(93deg, #21222d 0%, #f6779d23 90%);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(4px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    padding: 40px 20px;
+
+    :global(.otp-container) {
+        display: flex;
+        justify-content: space-between;
+        gap: 4px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    :global(.otp-input) {
+        flex: 1;
+        height: 48px;
+        font-size: 20px;
+        text-align: center;
+        background: #93939924;
+        border-radius: 5px;
+        border: 1px solid rgba(255, 255, 255, 0.062);
+        color: #FFF;
+        outline: none;
+        box-shadow: none;
+    }
+    
+}
+
+.otpButton {
+    background-color: $primary-color;
+    color: #FFF;
+    border: 0px;
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+}

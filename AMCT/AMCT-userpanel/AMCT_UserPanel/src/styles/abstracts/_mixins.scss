@@ -1,0 +1,31 @@
+// _mixins.scss
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin box-shadow($color) {
+    box-shadow: 0 2px 4px $color;
+}
+
+@mixin respond-to($breakpoint) {
+    @if $breakpoint ==mobile {
+        @media (max-width: 767px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==tablet {
+        @media (min-width: 767px) and (max-width: 1100px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==desktop {
+        @media (min-width: 1101px) {
+            @content;
+        }
+    }
+}

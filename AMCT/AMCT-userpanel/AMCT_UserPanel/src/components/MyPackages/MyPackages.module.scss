@@ -1,0 +1,128 @@
+@use "@/styles/abstracts/variables" as *;
+@use "@/styles/abstracts/mixins" as *;
+
+
+.HomePageMain33 {
+    :global(h2) {
+        font-size: 3.2rem;
+        font-weight: 700;
+        margin-bottom: 60px;
+
+        @include respond-to(mobile) {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+        }
+    }
+
+    .card {
+        background-color: transparent;
+        border-radius: 2px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        color: #000;
+        height: 100%;
+        // border: 8px solid $primary-color-2;
+
+        .cardHeader {
+            background: #ffffff;
+            text-align: center;
+            padding: 20px 0px;
+            border: 8px solid $primary-color-2;
+            margin-bottom: 20px;
+        }
+
+        .cardBody {
+            background: #ffffff;
+            border: 8px solid $primary-color-2;
+            border-bottom: 0px;
+        }
+
+        .cardFooter {
+            background: #ffffff;
+            border: 8px solid $primary-color-2;
+            border-top: 0px;
+        }
+
+        .linkTxt1 {
+            font-size: 15px;
+            cursor: pointer;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+
+        .linkTxt2 {
+            font-size: 17px;
+            font-weight: 500;
+        }
+
+        .cardIcon1 {
+            font-size: 13px;
+        }
+
+        .cardText {
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+        }
+
+    }
+
+    .viewMore {
+        background-color: transparent;
+        font-size: 14px;
+        color: black;
+        border: none;
+        text-decoration: underline;
+
+        &:hover {
+            background-color: transparent;
+
+        }
+    }
+
+    .viewBtn {
+        border: 2px solid rgb(217, 176, 255);
+        padding: 0.4em 1em;
+        color: rgb(217, 176, 255);
+        font-size: 15px;
+        background-color: transparent;
+        border-radius: 14px;
+        font-weight: 700;
+
+        &:hover {
+            background-color: rgb(217, 176, 255);
+            color: #000;
+        }
+    }
+}
+
+.ViewDescModal {
+    .linkTxt1 {
+        font-size: 17px;
+        font-weight: 500;
+        cursor: pointer;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    .CloseBtn {
+        border: 2px solid rgb(217, 176, 255);
+        padding: 0.4em 1em;
+        color: #000;
+        font-size: 15px;
+        background-color: transparent;
+        border-radius: 14px;
+        font-weight: 700;
+
+        &:hover {
+            background-color: rgb(217, 176, 255);
+            color: #000;
+        }
+    }
+
+    :global(.btn-close) {
+        box-shadow: none !important;
+    }
+}

@@ -1,0 +1,73 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.dashInSecMain {
+  h1 {
+    font-size: 20px;
+
+    @include respond-to(mobile) {
+      font-size: 16px;
+    }
+  }
+
+  .dashInTxt1 {
+    color: #c5c5c5;
+
+    @include respond-to(mobile) {
+      font-size: 14px;
+    }
+  }
+}
+
+.dashChartSec {
+  :global(.card) {
+    background: rgba(41, 48, 61, 0.4431372549);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(60, 66, 78, 0.8470588235);
+    color: #fff;
+    height: 100%;
+
+    :global(.card-body) :global(.card-text) {
+      font-size: 14px;
+    }
+
+    :global(.card-body) :global(.card-title) {
+      font-size: 26px;
+      margin-bottom: 14px;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+  }
+}
+
+.createSealReqModal {
+  @include respond-to(desktop) {
+    :global(.modal-dialog) {
+      max-width: 600px;
+    }
+  }
+
+  :global(.modal-content) {
+    background: #21222d;
+    color: #fff;
+
+    :global(.modal-header) {
+      border: none;
+
+      :global(.modal-title) {
+        font-size: 20px;
+      }
+
+      :global(.btn-close) {
+        filter: invert(1);
+        opacity: 1;
+        box-shadow: none;
+      }
+    }
+
+
+  }
+}

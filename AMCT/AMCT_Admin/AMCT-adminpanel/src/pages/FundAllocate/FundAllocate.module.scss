@@ -1,0 +1,231 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.dashInSecMain {
+    h1 {
+        font-size: 20px;
+
+        @include respond-to(mobile) {
+            font-size: 16px;
+        }
+    }
+
+    h2 {
+        font-size: 20px;
+        color: $primary-color-2;
+
+        @include respond-to(mobile) {
+            font-size: 16px;
+        }
+    }
+
+    h5 {
+        font-size: 18px;
+        opacity: 0.8;
+
+        @include respond-to(mobile) {
+            font-size: 16px;
+        }
+    }
+
+    .dashInTxt1 {
+        color: #c5c5c5;
+        margin-bottom: 0px;
+
+        @include respond-to(mobile) {
+            font-size: 14px;
+        }
+    }
+}
+
+.dashChartSec {
+    :global(.card) {
+        background: rgba(41, 48, 61, 0.4431372549);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(60, 66, 78, 0.8470588235);
+        color: #fff;
+        height: 100%;
+
+        :global(.card-body) :global(.card-text) {
+            font-size: 14px;
+        }
+
+        :global(.card-body) :global(.card-title) {
+            font-size: 26px;
+            margin-bottom: 14px;
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+    }
+
+    :global(.form-label) {
+        font-size: 14px;
+    }
+
+    :global(.form-control) {
+        background: rgba(0, 0, 0, 0.14);
+        backdrop-filter: blur(34px);
+        -webkit-backdrop-filter: blur(34px);
+        color: #fff;
+        border: 1px solid rgba(114, 114, 114, 0.23);
+        font-size: 14px;
+        box-shadow: none !important;
+
+        &::placeholder {
+            color: #fff;
+            opacity: 0.8;
+        }
+
+        &:hover {
+            border-color: $primary-color;
+        }
+
+        &:focus {
+            background: rgba(0, 0, 0, 0.14);
+            backdrop-filter: blur(34px);
+            -webkit-backdrop-filter: blur(34px);
+            color: #fff;
+
+        }
+
+        &:focus-within {
+            border-color: $primary-color;
+        }
+    }
+
+    :global(.form-select) {
+        background: rgba(0, 0, 0, 0.14);
+        backdrop-filter: blur(34px);
+        -webkit-backdrop-filter: blur(34px);
+        color: #fff;
+        border: 1px solid rgba(114, 114, 114, 0.23);
+        font-size: 13px;
+        box-shadow: none !important;
+        background-image: url("../../assets/images/icons/download-svg.png");
+        background-repeat: no-repeat;
+        background-position: right 10px center;
+        background-size: 12px;
+
+        option {
+            background-color: #21222d;
+        }
+
+        &:hover {
+            border-color: $primary-color;
+        }
+
+        &:focus-within {
+            border-color: $primary-color;
+        }
+    }
+
+    .btnSubmit {
+        background-color: $primary-color;
+        padding: 5px 18px;
+        font-size: 14px;
+        border: 1px solid $primary-color;
+        color: #fff;
+    }
+}
+
+.userfilterSec {
+  :global(.card) {
+    background: rgba(41, 48, 61, 0.4431372549);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(60, 66, 78, 0.8470588235);
+    color: #fff;
+    height: 100%;
+
+    :global(.input-group) {
+      border: 1px solid #717171;
+      border-radius: 5px;
+
+      &:hover {
+        border-color: $primary-color;
+      }
+
+      &:focus-within {
+        border-color: $primary-color;
+      }
+    }
+
+    :global(.input-group-text) {
+      border: none;
+    }
+
+    :global(.form-control) {
+      border: none;
+
+      &::placeholder {
+        color: grey !important;
+        opacity: 1;
+        font-size: 14px;
+      }
+
+      &:focus {
+        box-shadow: none !important;
+        outline: none;
+        border-color: white;
+      }
+    }
+
+    .btnCss {
+      background: transparent;
+      color: #fff;
+      border: 1px solid #717171;
+      padding: 8px 14px 8px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+
+      &:hover {
+        border-color: $primary-color;
+      }
+
+      .btnIco {
+        font-size: 15px;
+        vertical-align: text-top;
+      }
+    }
+
+    :global(.form-select) {
+      background: transparent;
+      color: #fff;
+      border: 1px solid #717171;
+      font-size: 12px;
+      box-shadow: none;
+      background-image: url("../../assets/images/icons/download-svg.png");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
+      background-size: 10px;
+      padding: 8px 14px 8px 8px;
+      width: 190px;
+
+      option {
+        background-color: #21222d;
+      }
+
+      &:hover {
+        border-color: $primary-color;
+      }
+    }
+
+    .btnSubmitOff {
+      background-color: $primary-color;
+      padding: 5px 14px;
+      font-size: 13px;
+      border: 1px solid $primary-color;
+      color: #FFF;
+      border-radius: 4px;
+
+      &:hover {
+        background-color: $primary-color;
+        border: 1px solid $primary-color;
+        color: #FFF;
+      }
+    }
+  }
+}

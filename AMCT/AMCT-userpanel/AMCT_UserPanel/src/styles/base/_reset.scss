@@ -1,0 +1,52 @@
+/* _reset.scss */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::placeholder {
+  color: #ffffff6e !important;
+}
+
+.rdt_Pagination button {
+  color: white;
+  fill: white;
+}
+
+.rdt_Pagination button:hover {
+  color: #f6779d;
+  fill: #f6779d;
+}
+
+.rdt_Pagination button:disabled {
+  color: rgba(255, 255, 255, 0.4);
+  fill: rgba(255, 255, 255, 0.4);
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+

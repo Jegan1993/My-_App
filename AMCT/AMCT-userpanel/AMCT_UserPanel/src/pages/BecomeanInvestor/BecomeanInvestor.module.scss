@@ -1,0 +1,124 @@
+@use "@/styles/abstracts/variables" as *;
+@use "@/styles/abstracts/mixins" as *;
+
+
+.InvestorPageMain {
+    :global(h2) {
+        font-size: 3.2rem;
+        font-weight: 700;
+        margin-bottom: 40px;
+
+        @include respond-to(mobile) {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+        }
+    }
+
+
+    .card {
+        background: #ffffff0e;
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        color: #fff;
+        padding: 40px 20px;
+        margin-top: 30px;
+
+        :global(.react-tel-input .flag-dropdown) {
+            background: transparent;
+            border: none !important;
+        }
+
+        :global(.react-tel-input .selected-flag:hover) {
+            &:hover {
+                background-color: transparent;
+                background: transparent;
+            }
+        }
+
+        :global(.react-tel-input .flag-dropdown.open) {
+            background-color: transparent;
+            background: transparent;
+        }
+
+        :global(.react-tel-input .flag-dropdown.open .selected-flag) {
+            background-color: transparent;
+            background: transparent;
+        }
+
+        :global(.country-name) {
+            color: #000;
+        }
+
+        :global(.react-tel-input .form-control) {
+            padding-left: 30px;
+        }
+
+        :global(h4) {
+            font-size: 24px;
+        }
+
+        :global(p) {
+            font-size: 15px;
+        }
+
+        :global(.form-label) {
+            font-size: 14px;
+        }
+
+        :global(.form-control) {
+            background: rgba(48, 48, 48, 0.068);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            color: #fff;
+            border: 1px solid rgba(131, 131, 131, 0.274);
+            font-size: 14px;
+            box-shadow: none;
+            padding: 8px 14px;
+            width: 100%;
+
+            &::placeholder {
+                color: #fff;
+                opacity: 0.6;
+            }
+        }
+
+        .btnSubmit {
+            border: 1px solid $primary-color-2;
+            background-color: $primary-color-2;
+            color: #000;
+            padding: 5px 18px;
+            font-size: 14px;
+
+            &:active {
+                border: 1px solid $primary-color-2;
+                background-color: $primary-color-2;
+                color: #000;
+
+            }
+        }
+    }
+}
+
+.leftShadow {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+
+    &::after {
+        content: "";
+        position: absolute;
+        left: 10%;
+        height: 1px;
+        width: 80%;
+        top: 0;
+        background: linear-gradient(to right,
+                rgba($primary-color-2, 0) 0%,
+                $primary-color-2 30%,
+                $primary-color-2 70%,
+                rgba($primary-color-2, 0) 100%);
+    }
+}

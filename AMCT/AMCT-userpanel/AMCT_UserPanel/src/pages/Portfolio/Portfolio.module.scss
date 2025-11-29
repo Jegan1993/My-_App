@@ -1,0 +1,15 @@
+@use '@/styles/abstracts/variables' as *;
+@use '@/styles/abstracts/mixins' as *;
+
+.PortfolioPageMain {
+
+    .containerMain {
+        background-color: #29303d71;
+        padding: 20px 20px;
+        border-radius: 10px;
+
+        @include respond-to(mobile) {
+            padding: 5px 10px;
+        }
+    }
+}

@@ -1,0 +1,45 @@
+const express = require("express")
+const adminController = require("../../controller/AdminController/AdminControl")
+const PackageController = require("../../controller/AdminController/Package")
+const UserController = require("../../controller/AdminController/UserDetails")
+const TransactionController = require("../../controller/AdminController/Transaction")
+const verifyToken = require("../../JWT/Jwtverify")
+const router = express.Router()
+
+//login users
+router.post("/registor", adminController.Register)
+router.post("/login", adminController.AdminLogin)
+router.post("/verifyOtp", adminController.verifyOtp)
+router.post("/ResetOtp" , adminController.ResetOtp)
+router.post("/forgotPassword", adminController.forgotPassword)
+router.post("/resetPassword/:token", adminController.resetPassword)
+router.post("/resendOtp", adminController.resendOtp)
+router.post("/userCreate", adminController.CreateUser)
+router.get("/Admin" ,adminController.Admin)
+router.get("/getAdminDataId/:id" , adminController.getAdminDataId)
+//package
+router.get("/packageList", PackageController.PackageAll)
+router.post("/package", PackageController.Package)
+router.post("/packgeRole" , PackageController.PackageRole)
+router.post("/packageEdit", PackageController.PackageEdit)
+router.post("/packageDelete", PackageController.PackageDelete)
+router.get("/PackageNameList" ,PackageController.PackageNameList)
+router.post("/FilterTime",PackageController.FilterTime)
+//Transaction
+router.post("/transaction", TransactionController.transaction)
+router.get("/transPopulate", TransactionController.TranctionPopulate)
+router.get("/transHistory" ,TransactionController.transHistory)
+router.post("/packageTrans", TransactionController.packageTrans )
+router.post("/FundAdd" , TransactionController.AddFund)
+router.get("/searchTrans" , TransactionController.SearchTransaction)
+router.get("/AddFundList" ,TransactionController.AddFundList )
+//User
+
+router.get("/UserCount", UserController.usercount)
+router.post("/UserEdit", UserController.userEdit)
+router.post("/userDelete", UserController.userDelete)
+router.get("/SearchUser", UserController.SearchUser)
+router.get("/SearchPackage", PackageController.SearchPackage)
+router.get("/userInvestor" ,UserController.userInvestor)
+
+module.exports = router
